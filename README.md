@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-rajeeb"><img src="https://img.shields.io/badge/LinkedIn-ali--rajeeb-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="https://x.com/Ali4ecx"><img src="https://img.shields.io/badge/X-@Ali4ecx-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://orcid.org/0009-0009-7853-3134"><img src="https://img.shields.io/badge/ORCID-0009--0009--7853--3134-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
 </p>
 
