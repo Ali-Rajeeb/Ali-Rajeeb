@@ -1,7 +1,9 @@
-<h1 align="center">Hi, I'm Ali 👋</h1>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Hello, I'm Ali Rajeeb — Backend / Full-Stack Developer" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=600&lines=Backend+%2F+Full-Stack+Developer;Go+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+React;APIs%2C+networks+and+things+that+must+stay+up" alt="Backend / Full-Stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1100&color=E6C36A&center=true&vCenter=true&width=600&lines=Go+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+React;APIs%2C+networks+and+things+that+must+stay+up;Clean+code%2C+calm+on-call" alt="Go · Node.js · Python · React" />
 </p>
 
 <p align="center">
@@ -11,6 +13,10 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-rajeeb"><img src="https://img.shields.io/badge/LinkedIn-ali--rajeeb-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://orcid.org/0009-0009-7853-3134"><img src="https://img.shields.io/badge/ORCID-0009--0009--7853--3134-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </p>
 
 ### `$ whoami`
@@ -94,7 +100,9 @@ func main() {
 | [IDManager](https://github.com/Ali-Rajeeb/IDManager) | RFID card reader wired to a web panel for identity checks and access logs | Node.js · SQLite |
 | [AirCursor](https://github.com/Ali-Rajeeb/AirCursor) | Move the mouse cursor with your fingers, tracked live from the webcam | Python · OpenCV |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
 <p align="center">
   <em>I'd tell you a UDP joke, but you might not get it.<br />For everything else there's TCP — my inbox is open. 📬</em>
