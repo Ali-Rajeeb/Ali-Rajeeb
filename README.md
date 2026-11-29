@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ali 👋</h1>
+<h1 align="center">Hi, I'm Ali </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=600&lines=Backend+%2F+Full-Stack+Developer;Go+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+React;APIs%2C+networks+and+things+that+must+stay+up" alt="Backend / Full-Stack Developer" />
