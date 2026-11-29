@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ali </h1>
+<h1 align="center">Hi, I'm Ali 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=3FB950&center=true&vCenter=true&width=600&lines=Backend+%2F+Full-Stack+Developer;Go+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+React;APIs%2C+networks+and+things+that+must+stay+up" alt="Backend / Full-Stack Developer" />
@@ -49,13 +49,45 @@ func main() {
 }
 ```
 
-### 🧰 Toolbox
+### Toolbox
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,nodejs,python,fastapi,react,ts,postgres,mysql,docker,linux,git,gitlab&perline=12" alt="Go, Node.js, Python, FastAPI, React, TypeScript, PostgreSQL, MySQL, Docker, Linux, Git, GitLab" />
-</p>
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" />
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-161B22?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Database</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=4F8FE0" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=5D9BC7" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MariaDB-161B22?style=for-the-badge&logo=mariadb&logoColor=C0765A" alt="MariaDB" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+      <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/GitLab_CI-161B22?style=for-the-badge&logo=gitlab&logoColor=FC6D26" alt="GitLab CI" />
+    </td>
+  </tr>
+</table>
 
-### 📌 A few things I've built
+### A few things I've built
 
 | Project | What it is | Stack |
 | --- | --- | --- |
